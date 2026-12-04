@@ -57,6 +57,11 @@
         }
       }
       * { box-sizing: border-box; }
+      /* 狭幅対策：グリッド項目が内容の最小幅で列を押し広げないようにする */
+      .field, .kv, .stat { min-width: 0; }
+      .kv .v { word-break: break-all; }
+      .settings-grid, .summary-grid, .kv-grid { min-width: 0; }
+      input { max-width: 100%; }
       html { -webkit-text-size-adjust: 100%; }
       body {
         margin: 0;
